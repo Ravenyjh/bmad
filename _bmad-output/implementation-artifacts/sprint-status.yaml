@@ -1,0 +1,111 @@
+# generated: 2025-12-26
+# project: bmad
+# project_key: 0g-compute-router
+# tracking_system: file-system
+# story_location: {project-root}/_bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2025-12-26
+project: bmad
+project_key: 0g-compute-router
+tracking_system: file-system
+story_location: "{project-root}/_bmad-output/implementation-artifacts"
+
+development_status:
+  # Epic 1: 用户认证与 API Key 管理
+  epic-1: done
+  1-1-user-data-model-and-wallet-association: done
+  1-2-wallet-connection-and-user-authentication: done
+  1-3-api-key-data-model-and-storage: done
+  1-4-api-key-validation-middleware: done
+  1-5-generate-signature-based-api-key: done
+  1-6-api-key-management-endpoints: done
+  epic-1-retrospective: optional
+
+  # Epic 2: 账户充值与余额管理
+  epic-2: in-progress
+  2-1-credit-account-data-model: done
+  2-2-0g-contract-integration-and-balance-query: done
+  2-3-deposit-from-wallet-to-main-account: done
+  2-4-withdraw-from-main-account-to-wallet: cancelled  # 产品决策: 不支持用户提现
+  2-5-on-chain-deposit-event-listener: done
+  2-6-balance-alert-notification-system: backlog
+  epic-2-retrospective: optional
+
+  # Epic 3: 基础 AI 推理服务 (MVP)
+  epic-3: backlog
+  3-1-provider-data-model: backlog
+  3-2-provider-registry-sync-service: backlog
+  3-3-basic-routing-engine-round-robin: backlog
+  3-4-openai-compatible-v1-models-endpoint: backlog
+  3-5-openai-compatible-v1-chat-completions-endpoint-non-streaming: backlog
+  3-6-streaming-response-support-sse: backlog
+  3-7-credit-real-time-deduction-pre-deduct-mode: backlog
+  3-8-insufficient-balance-handling-and-error-response: backlog
+  epic-3-retrospective: optional
+
+  # Epic 4: 高级路由与健康管理
+  epic-4: backlog
+  4-1-failover-mechanism: backlog
+  4-2-request-retry-logic: backlog
+  4-3-passive-health-check: backlog
+  4-4-circuit-breaker-mechanism: backlog
+  4-5-provider-status-management: backlog
+  epic-4-retrospective: optional
+
+  # Epic 5: Provider Sub-Account 管理与结算
+  epic-5: backlog
+  5-1-sub-account-data-model: backlog
+  5-2-create-sub-account-for-provider: backlog
+  5-3-dynamic-topup-strategy-implementation: backlog
+  5-4-automatic-refund-mechanism: backlog
+  5-5-daily-reconciliation-task: backlog
+  5-6-reconciliation-discrepancy-alerts: backlog
+  epic-5-retrospective: optional
+
+  # Epic 6: 请求追溯与透明度
+  epic-6: backlog
+  6-1-trace-data-model: backlog
+  6-2-inference-request-trace-recording: backlog
+  6-3-get-v1-traces-chat-id-endpoint: backlog
+  6-4-tee-signature-recording: backlog
+  6-5-tee-public-key-query: backlog
+  epic-6-retrospective: optional
+
+  # Epic 7: Web Dashboard 用户界面
+  epic-7: backlog
+  7-1-nextjs-project-initialization-and-basic-layout: backlog
+  7-2-wallet-connection-feature-rainbowkit-wagmi: backlog
+  7-3-balance-query-and-display: backlog
+  7-4-api-key-management-interface-list-create-revoke: backlog
+  7-5-documentation-links-and-usage-instructions: backlog
+  7-6-responsive-design-and-openrouter-style-optimization: backlog
+  epic-7-retrospective: optional
